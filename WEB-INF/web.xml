@@ -1,0 +1,107 @@
+<web-app>
+<servlet>
+<servlet-name>register</servlet-name>
+<servlet-class>RegisterComplaintServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>register</servlet-name>
+<url-pattern>/register</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>track</servlet-name>
+<servlet-class>TrackComplaintServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>track</servlet-name>
+<url-pattern>/track</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>adminLogin</servlet-name>
+<servlet-class>AdminLoginServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>adminLogin</servlet-name>
+<url-pattern>/adminLogin</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>history</servlet-name>
+    <servlet-class>AdminHistoryServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>history</servlet-name>
+    <url-pattern>/history</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>adminLogout</servlet-name>
+    <servlet-class>AdminLogoutServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>adminLogout</servlet-name>
+    <url-pattern>/adminLogout</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>userSignup</servlet-name>
+    <servlet-class>UserSignupServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>userSignup</servlet-name>
+    <url-pattern>/userSignup</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>userLogin</servlet-name>
+    <servlet-class>UserLoginServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>userLogin</servlet-name>
+    <url-pattern>/userLogin</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>userLogout</servlet-name>
+    <servlet-class>UserLogoutServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>userLogout</servlet-name>
+    <url-pattern>/userLogout</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>UserComplaintsServlet</servlet-name>
+    <servlet-class>UserComplaintsServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>UserComplaintsServlet</servlet-name>
+    <url-pattern>/myComplaints</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>dashboard</servlet-name>
+    <servlet-class>AdminDashboardServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>dashboard</servlet-name>
+    <url-pattern>/dashboard</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+<servlet-name>update</servlet-name>
+<servlet-class>UpdateStatusServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>update</servlet-name>
+<url-pattern>/update</url-pattern>
+</servlet-mapping>
+
+</web-app>

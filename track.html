@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Track Complaint</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<div class="stars"></div>
+
+<div class="navbar">
+    <h2>Online Complaint System</h2>
+    <div>
+        <a href="complaint.html">Register</a>
+        <a href="track.html">Track</a>
+        <a href="userLogin.jsp">Logout</a>
+    </div>
+</div>
+
+<div class="center-wrapper">
+
+    <div class="login-card">
+
+        <h2><i class="fa-solid fa-magnifying-glass"></i> Track Complaint</h2>
+        <p style="margin-bottom:20px; font-size:14px;">
+            Enter your Complaint ID to check the current status
+        </p>
+
+        <form action="track" method="post" onsubmit="showLoader()">
+    <input type="text" name="complaintId" 
+           placeholder="Enter Complaint ID (e.g. CMP123456)" required>
+    <button type="submit">Track Now</button>
+</form>
+
+<div id="loader" class="loader" style="display:none;"></div>
+
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Online Complaint System | All Rights Reserved
+</footer>
+
+<script>
+function showLoader(){
+    document.getElementById("loader").style.display = "block";
+}
+</script>
+
+
+</body>
+</html>

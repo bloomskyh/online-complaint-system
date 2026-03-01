@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register Complaint</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function validateForm() {
+    let desc = document.forms["f"]["description"].value;
+
+    if(desc.trim() === "") {
+        alert("Please enter complaint description");
+        return false;
+    }
+
+    if(desc.length < 10) {
+        alert("Description must be at least 10 characters");
+        return false;
+    }
+
+    return true;
+}
+</script>
+</head>
+
+<body>
+
+<div class="navbar">
+    <h2>Online Complaint System</h2>
+    <div>
+        <a href="complaint.html">Register</a>
+        <a href="track.html">Track</a>
+        <a href="userLogin.jsp">Logout</a>
+    </div>
+</div>
+
+<div class="center-wrapper">
+
+    <div class="signup-card">
+
+        <h2>Register a Complaint</h2>
+        <p class="login-subtext">
+            Submit your issue and our team will resolve it promptly
+        </p>
+
+        <form name="f" action="register" method="post" onsubmit="return validateForm()">
+
+            <select name="category" required>
+                <option value="">Select Category</option>
+                <option value="Technical">Technical</option>
+                <option value="Billing">Billing</option>
+                <option value="Service">Service</option>
+            </select>
+
+            <textarea name="description" 
+                      placeholder="Describe your issue in detail..."
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit">Submit Complaint</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Online Complaint System | All Rights Reserved
+</footer>
+
+</body>
+</html>
